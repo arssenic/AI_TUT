@@ -1,0 +1,10 @@
+streamlit
+openai-whisper
+faster-whisper
+transformers
+sentence-transformers
+faiss-cpu
+torch
+tensorflow
+tf-keras
+numpy
